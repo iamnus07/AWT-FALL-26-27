@@ -9,9 +9,9 @@ function Header() {
 }
 
 // Props (TypeScript: name is text, students is number)
-// Student counter state is lifted here so popularity reacts to Add/Remove
+
 function CourseCard({ name, students }: { name: string; students: number }) {
-    const [count, setCount] = useState(students); // ← shared state
+    const [count, setCount] = useState(students); 
 
     return (
         <div className="course-card">
